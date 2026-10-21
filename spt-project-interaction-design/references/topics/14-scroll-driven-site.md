@@ -145,3 +145,7 @@ For each selected pattern, apply the relevant checks below; omitted patterns are
 - The actual browser route has been checked at the section boundaries and during reverse scrolling.
 
 When reporting the result, provide the route, the asset sources, the interaction summary, the responsive behavior, and the checks that were actually run. Do not return a video-only deliverable unless the user separately asks for a rendered video.
+
+## 相关任务
+
+若目标是作品的进入、聚焦、详情与返回，而非滚动章节本身，按需读 [28 · 电影式个人网站](28-cinematic-web-narrative.md)。保持直接链接和导航，避免额外叠加一套滚动控制器。

@@ -8,3 +8,7 @@ desktop.ini
 __pycache__/
 .vscode/
 .idea/
+
+# Rebuildable maintenance outputs
+.tmp/
+downloads/*.tmp

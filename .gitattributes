@@ -2,3 +2,7 @@
 *.md text eol=lf
 *.yaml text eol=lf
 *.zip binary
+
+*.py text eol=lf
+*.json text eol=lf
+LICENSE text eol=lf

@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "version": "1.1.0",
+  "date": "2026-10-21",
+  "skill": "spt-project-interaction-design",
+  "archive": "downloads/SPT-交互设计总Skill-33主题-v1.1.0.zip",
+  "topics": [
+    {
+      "id": 1,
+      "title": "7种加载动效",
+      "path": "spt-project-interaction-design/references/topics/01-loading-feedback.md",
+      "summary": "整页加载、骨架、扫光、Spinner、线形与环形进度、按钮加载"
+    },
+    {
+      "id": 2,
+      "title": "浮层与通知选型",
+      "path": "spt-project-interaction-design/references/topics/02-overlay-components.md",
+      "summary": "6 种浮层，以及 Tooltip、Toast、Alert 的用途、焦点与播报区别"
+    },
+    {
+      "id": 3,
+      "title": "7种导航组件",
+      "path": "spt-project-interaction-design/references/topics/03-navigation-components.md",
+      "summary": "Tabs、分段控制器、面包屑、侧栏、底部导航、步骤、分页"
+    },
+    {
+      "id": 4,
+      "title": "8种展开组件",
+      "path": "spt-project-interaction-design/references/topics/04-expansion-components.md",
+      "summary": "手风琴、折叠、树形、下拉、卡片、侧栏、径向菜单、容器转换"
+    },
+    {
+      "id": 5,
+      "title": "6种拖拽交互",
+      "path": "spt-project-interaction-design/references/topics/05-drag-interactions.md",
+      "summary": "拖放、排序、滑杆、尺寸调整、框选、上传"
+    },
+    {
+      "id": 6,
+      "title": "7种形态变化",
+      "path": "spt-project-interaction-design/references/topics/06-shape-morph.md",
+      "summary": "圆变胶囊、胶囊变卡片、紧凑展开、圆角、尺寸、重排、逆向收起"
+    },
+    {
+      "id": 7,
+      "title": "8种下拉选单",
+      "path": "spt-project-interaction-design/references/topics/07-dropdown-patterns.md",
+      "summary": "单选、分组、搜索、分裂按钮、日期范围、级联、多标签、超级菜单"
+    },
+    {
+      "id": 8,
+      "title": "7种图表交互",
+      "path": "spt-project-interaction-design/references/topics/08-chart-interactions.md",
+      "summary": "刷选、十字准线、高亮、提示、图例筛选、缩放、下钻"
+    },
+    {
+      "id": 9,
+      "title": "10种高级UI交互",
+      "path": "spt-project-interaction-design/references/topics/09-advanced-ui-interactions.md",
+      "summary": "主题扩散、排序、批量选择、吸附、展开、回弹、联动、删除、堆叠、让位"
+    },
+    {
+      "id": 10,
+      "title": "8种质感动效",
+      "path": "spt-project-interaction-design/references/topics/10-physical-motion.md",
+      "summary": "磁吸、形变、视差、中心聚焦、液态Tab、图片展开、手势转场、碰撞"
+    },
+    {
+      "id": 11,
+      "title": "7种跟手交互",
+      "path": "spt-project-interaction-design/references/topics/11-gesture-interactions.md",
+      "summary": "跟手返回、滑出取消、局部文字、方向锁定、中途接管、落点预览、阻尼"
+    },
+    {
+      "id": 12,
+      "title": "7种图片交互",
+      "path": "spt-project-interaction-design/references/topics/12-image-interactions.md",
+      "summary": "前后对比、遮罩、像素、水波、揭角、拖尾、悬停反光"
+    },
+    {
+      "id": 13,
+      "title": "7种标题文字动效",
+      "path": "spt-project-interaction-design/references/topics/13-title-text-motion.md",
+      "summary": "拆字、模糊、乱码解码、打字机、渐变扫光、遮罩、描边书写"
+    },
+    {
+      "id": 14,
+      "title": "3种官网滚动交互",
+      "path": "spt-project-interaction-design/references/topics/14-scroll-driven-site.md",
+      "summary": "开屏、横向段落、可逆爆炸图"
+    },
+    {
+      "id": 15,
+      "title": "5种无限画布交互",
+      "path": "spt-project-interaction-design/references/topics/15-infinite-canvas.md",
+      "summary": "平移缩放、框选分组、连线、自动布局、小地图"
+    },
+    {
+      "id": 16,
+      "title": "AI整体UI设计流程",
+      "path": "spt-project-interaction-design/references/topics/16-ai-ui-workflow.md",
+      "summary": "全局规范、结构、功能状态、概念图、编码、资产"
+    },
+    {
+      "id": 17,
+      "title": "6种空间卡片编排",
+      "path": "spt-project-interaction-design/references/topics/17-spatial-card-layouts.md",
+      "summary": "扇形、纵深、圆柱、球面、螺旋、波浪矩阵"
+    },
+    {
+      "id": 18,
+      "title": "概念图到代码",
+      "path": "spt-project-interaction-design/references/topics/18-concept-to-code.md",
+      "summary": "参考分析、概念方向、后台主题、定向修改、独立资产、落地"
+    },
+    {
+      "id": 19,
+      "title": "6种组件微交互",
+      "path": "spt-project-interaction-design/references/topics/19-component-micro-interactions.md",
+      "summary": "多选标签、删除补位、光标联想、字号刻度、触点倾斜、录音条"
+    },
+    {
+      "id": 20,
+      "title": "5种导航交互",
+      "path": "spt-project-interaction-design/references/topics/20-navigation-interactions.md",
+      "summary": "卡片展开、气泡、错峰、Dock、悬停预览"
+    },
+    {
+      "id": 21,
+      "title": "5种标题动效",
+      "path": "spt-project-interaction-design/references/topics/21-heading-motion.md",
+      "summary": "遮罩揭示、模糊聚焦、滚动点亮、图片填字、标题收拢"
+    },
+    {
+      "id": 22,
+      "title": "4种任务反馈",
+      "path": "spt-project-interaction-design/references/topics/22-task-feedback.md",
+      "summary": "真实阶段、结果逐步可用、旧结果隔离、局部重试"
+    },
+    {
+      "id": 23,
+      "title": "3种编辑工具交互",
+      "path": "spt-project-interaction-design/references/topics/23-reversible-editing.md",
+      "summary": "非破坏性编辑、撤销分组、状态快照"
+    },
+    {
+      "id": 24,
+      "title": "全局命令面板",
+      "path": "spt-project-interaction-design/references/topics/24-command-palette.md",
+      "summary": "内容与动作、分步参数、可用条件、中文输入、焦点恢复"
+    },
+    {
+      "id": 25,
+      "title": "6种后台菜单",
+      "path": "spt-project-interaction-design/references/topics/25-dashboard-menus.md",
+      "summary": "高亮移动、子菜单、顶部面板、Dock、命令面板、状态徽标"
+    },
+    {
+      "id": 26,
+      "title": "6种连续布局交互",
+      "path": "spt-project-interaction-design/references/topics/26-connected-layouts.md",
+      "summary": "重叠吸顶、标题联动、非模态面板、日历补录、主操作导航、局部翻页"
+    },
+    {
+      "id": 27,
+      "title": "3种触感交互",
+      "path": "spt-project-interaction-design/references/topics/27-paper-interactions.md",
+      "summary": "贴纸揭起、信封展开、小票打印，附独立实现细则"
+    },
+    {
+      "id": 28,
+      "title": "电影式个人网站",
+      "path": "spt-project-interaction-design/references/topics/28-cinematic-web-narrative.md",
+      "summary": "用连续镜头组织作品浏览，进入详情与返回保持来源和位置"
+    },
+    {
+      "id": 29,
+      "title": "粒子交互",
+      "path": "spt-project-interaction-design/references/topics/29-particle-interactions.md",
+      "summary": "局部拨散归位、同点形态切换、真实音频响应与性能回退"
+    },
+    {
+      "id": 30,
+      "title": "图片材质交互",
+      "path": "spt-project-interaction-design/references/topics/30-image-materials.md",
+      "summary": "近似重打光、同图透镜、连续图片条带及资产边界"
+    },
+    {
+      "id": 31,
+      "title": "小房间网站",
+      "path": "spt-project-interaction-design/references/topics/31-explorable-room.md",
+      "summary": "物件导航、2.5D 热点、镜头进出、昼夜状态与直达入口"
+    },
+    {
+      "id": 32,
+      "title": "手机端适配",
+      "path": "spt-project-interaction-design/references/topics/32-mobile-adaptation.md",
+      "summary": "定位溢出，调整布局、裁切、文字与触屏操作，保护桌面效果"
+    },
+    {
+      "id": 33,
+      "title": "网页视觉评审与定向修改",
+      "path": "spt-project-interaction-design/references/topics/33-review-and-refine-ui.md",
+      "summary": "只读诊断、限定修改、保持同一素材与浏览路径复查"
+    }
+  ]
+}

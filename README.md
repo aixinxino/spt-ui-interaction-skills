@@ -2,18 +2,22 @@
 
 **让 AI 先看你的项目，再决定该用哪些交互。**
 
-整合 SPT 的 **27 个 UI 与交互设计主题**，从加载、导航、拖拽、图表，到跟手反馈、编辑撤销与纸张触感。你不用先记住每一种效果的名字：把资料交给能读取项目的编程 AI，让它根据真实任务选择、组合并实现。
+整合 SPT 的 **33 个 UI 与交互设计主题**，从加载、导航、拖拽、图表，到跟手反馈、编辑撤销与纸张触感。你不用先记住每一种效果的名字：把资料交给能读取项目的编程 AI，让它根据真实任务选择、组合并实现。
 
 它也可以给出结论：**这里已经够用了，不需要再加动画。**
 
-> 一个总 Skill 入口，27 份按需参考，3 份纸张交互细则。不需要安装，不把全部效果塞进同一个项目。
+> 一个总 Skill 入口，33 份按需参考，3 份纸张交互细则。不需要安装，不把全部效果塞进同一个项目。
+
+当前资料版本：**v1.1.0 · 2026-10-21**。本轮补入电影式网站、粒子、图片材质、小房间、手机适配与网页评审，并更新浮层与通知选型。查看 [更新记录](CHANGELOG.md) 与 [内容来源及验证范围](docs/内容来源与验证范围.md)。
 
 ## 下载与入口
 
-- **[下载可直接分享的完整 ZIP](downloads/SPT-交互设计总Skill-27主题-v1.zip?raw=1)**
+- **[下载可直接分享的完整 ZIP](https://github.com/aixinxino/spt-ui-interaction-skills/blob/main/downloads/SPT-交互设计总Skill-33主题-v1.1.0.zip?raw=1)**
 - [阅读总 Skill](spt-project-interaction-design/SKILL.md)
 - [阅读详细使用说明](docs/使用说明.md)
-- [查看 27 个主题](#主题目录)
+- [查看 33 个主题](#主题目录)
+
+解压后可离线阅读入口与主题参考；上面的下载入口及文末历史包链接跳转 GitHub，需要联网。
 
 ## 适合谁？
 
@@ -82,14 +86,21 @@
 | 手账贴纸需要可揭起拖动 | 贴纸揭起与取消、保存规则 | 信封和小票 |
 | 高频业务列表的状态反馈已经完整 | 保留现有交互 | 为了“高级”增加等待动画 |
 
+## 从具体问题开始
+
+- **电脑正常、手机挤或溢出**：从 [32 · 手机端适配](spt-project-interaction-design/references/topics/32-mobile-adaptation.md) 开始，先定位问题，再重排相关区域。
+- **页面能用，但越让 AI 改越不满意**：从 [33 · 网页评审](spt-project-interaction-design/references/topics/33-review-and-refine-ui.md) 开始，先明确主任务和证据，再定向修改。
+- **明确要创意作品网站**：比较 [28 · 电影式浏览](spt-project-interaction-design/references/topics/28-cinematic-web-narrative.md) 与 [31 · 小房间导航](spt-project-interaction-design/references/topics/31-explorable-room.md)，保留真实链接和直接入口。
+- **只想补一种视觉表现**：按需读 [29 · 粒子](spt-project-interaction-design/references/topics/29-particle-interactions.md) 或 [30 · 图片材质](spt-project-interaction-design/references/topics/30-image-materials.md)，先确认素材和性能条件。
+
 ## 主题目录
 
-编号对应原系列整理顺序。**27 是主题份数，不是 27 个互不重复的效果。** 导航、标题、拖拽等内容有交叉，总入口已说明它们的基础功能、行为细节与视觉润色如何取舍。
+编号对应原系列整理顺序。**33 是主题份数，不是 33 个互不重复的效果。** 导航、标题、拖拽等内容有交叉，总入口已说明它们的基础功能、行为细节与视觉润色如何取舍。
 
 | 编号 | 主题与参考 | 主要内容 |
 |---|---|---|
 | 01 | [7种加载动效](spt-project-interaction-design/references/topics/01-loading-feedback.md) | 整页加载、骨架、扫光、Spinner、线形与环形进度、按钮加载 |
-| 02 | [6种弹层组件](spt-project-interaction-design/references/topics/02-overlay-components.md) | Tooltip、Popover、Dropdown、Drawer、Bottom Sheet、Modal |
+| 02 | [浮层与通知选型](spt-project-interaction-design/references/topics/02-overlay-components.md) | 6 种浮层，以及 Tooltip、Toast、Alert 的用途、焦点与播报区别 |
 | 03 | [7种导航组件](spt-project-interaction-design/references/topics/03-navigation-components.md) | Tabs、分段控制器、面包屑、侧栏、底部导航、步骤、分页 |
 | 04 | [8种展开组件](spt-project-interaction-design/references/topics/04-expansion-components.md) | 手风琴、折叠、树形、下拉、卡片、侧栏、径向菜单、容器转换 |
 | 05 | [6种拖拽交互](spt-project-interaction-design/references/topics/05-drag-interactions.md) | 拖放、排序、滑杆、尺寸调整、框选、上传 |
@@ -115,21 +126,33 @@
 | 25 | [6种后台菜单](spt-project-interaction-design/references/topics/25-dashboard-menus.md) | 高亮移动、子菜单、顶部面板、Dock、命令面板、状态徽标 |
 | 26 | [6种连续布局交互](spt-project-interaction-design/references/topics/26-connected-layouts.md) | 重叠吸顶、标题联动、非模态面板、日历补录、主操作导航、局部翻页 |
 | 27 | [3种触感交互](spt-project-interaction-design/references/topics/27-paper-interactions.md) | 贴纸揭起、信封展开、小票打印，附独立实现细则 |
+| 28 | [电影式个人网站](spt-project-interaction-design/references/topics/28-cinematic-web-narrative.md) | 用连续镜头组织作品浏览，进入详情与返回保持来源和位置 |
+| 29 | [粒子交互](spt-project-interaction-design/references/topics/29-particle-interactions.md) | 局部拨散归位、同点形态切换、真实音频响应与性能回退 |
+| 30 | [图片材质交互](spt-project-interaction-design/references/topics/30-image-materials.md) | 近似重打光、同图透镜、连续图片条带及资产边界 |
+| 31 | [小房间网站](spt-project-interaction-design/references/topics/31-explorable-room.md) | 物件导航、2.5D 热点、镜头进出、昼夜状态与直达入口 |
+| 32 | [手机端适配](spt-project-interaction-design/references/topics/32-mobile-adaptation.md) | 定位溢出，调整布局、裁切、文字与触屏操作，保护桌面效果 |
+| 33 | [网页视觉评审与定向修改](spt-project-interaction-design/references/topics/33-review-and-refine-ui.md) | 只读诊断、限定修改、保持同一素材与浏览路径复查 |
 
 ## 仓库结构
 
 ```text
 .
 ├── README.md
+├── LICENSE
+├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── catalog.json                 # 主题与当前资料包清单
+├── scripts/                     # 校验与可复现打包
 ├── docs/
-│   └── 使用说明.md
+│   ├── 使用说明.md
+│   └── 内容来源与验证范围.md
 ├── downloads/
-│   └── SPT-交互设计总Skill-27主题-v1.zip
+│   └── SPT-交互设计总Skill-33主题-v1.1.0.zip
 └── spt-project-interaction-design/
     ├── SKILL.md                  # 唯一总入口：检查项目、选型与约束
     ├── agents/openai.yaml        # 支持环境中的展示元数据
     └── references/
-        ├── topics/              # 27 份主题资料
+        ├── topics/              # 33 份主题资料
         └── paper/               # 贴纸、信封、小票的实现细则
 ```
 
@@ -142,9 +165,25 @@
 - **不自动扩大权限。** 使用资料不等于授权发布、安装、提交代码或向外发送文件。
 - **不承诺一键审美。** 概念图可以帮助明确方向，但不能代替真实排版、数据与交互验证。
 
-## 检查状态
+## 检查与维护
 
-当前 v1 已检查 Skill 格式、27 份主题覆盖、相对链接和分享 ZIP 的内容完整性；另做了 4 个只读模拟选型检查。**这些检查不等于全部交互已在真实项目或设备上运行验证。** 具体项目仍需检查正常完成、取消、重复输入、失败、手机布局和可访问性。
+资料按主题提供实现与验收要求，不代表全部模式都已在所有框架和设备上验证。近期视频的本地导出记录、实际网页检查与资料包检查范围见 [验证说明](docs/内容来源与验证范围.md)。
+
+维护者可使用 Python 3.10+，无需安装第三方依赖：
+
+```bash
+python -X utf8 scripts/validate.py --source-only
+python -X utf8 scripts/package.py
+python -X utf8 scripts/validate.py
+```
+
+校验覆盖主题登记、入口可达性、Markdown 文件链接、ZIP 完整性及包内文件与当前源文件一致性；不代替真实项目中的功能、可访问性或性能测试。协作方式见 [贡献指南](CONTRIBUTING.md)。
+
+## 许可与历史版本
+
+本仓库的原创指令、参考资料和维护脚本采用 [MIT License](LICENSE)，允许商用和修改，分发时保留版权与许可声明。外部链接指向的内容仍遵循各自许可。下载包不包含视频、音频、字体、第三方素材或私有项目配置。
+
+[27 主题历史 v1 包](https://github.com/aixinxino/spt-ui-interaction-skills/blob/main/downloads/SPT-交互设计总Skill-27主题-v1.zip?raw=1) 保留供旧链接使用；新用户使用上面的 33 主题 v1.1.0 包。
 
 ## 反馈
 
